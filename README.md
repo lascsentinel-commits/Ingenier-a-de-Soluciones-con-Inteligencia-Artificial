@@ -120,3 +120,8 @@ Para un aprendizaje más visual, puedes seguir la lista de reproducción complet
 
 - Lee la guía paso a paso en [`CONTRIBUTING.md`](./CONTRIBUTING.md).
 - Nadie modifica la rama principal directamente: envía tu PR desde un Fork y el Owner lo revisará tras pasar los escáneres gratuitos de seguridad.
+
+---
+
+## 📜 Términos de Uso
+El uso de este repositorio está sujeto a [`TERMS_OF_USE.md`](./TERMS_OF_USE.md).
